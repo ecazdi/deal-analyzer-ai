@@ -1,0 +1,5 @@
+apps/web/app
+apps/web/lib
+apps/web/app/api/analyze
+apps/web/app/api/checkout
+database
